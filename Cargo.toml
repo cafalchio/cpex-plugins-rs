@@ -2,6 +2,7 @@
 resolver = "3"
 members = [
     "crates/cpex-payload-marker",
+    "crates/cpex-sql-sanitizer",
     "crates/cpex-text-prefixer",
     "crates/cpex-tool-namespace",
 ]
